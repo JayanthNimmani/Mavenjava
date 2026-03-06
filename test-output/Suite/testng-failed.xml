@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test_herokuapp(failed)">
+    <classes>
+      <class name="Demo.Mavenjava.UITests">
+        <methods>
+          <include name="fileUploadTest"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- Demo.Mavenjava.UITests -->
+    </classes>
+  </test> <!-- Test_herokuapp(failed) -->
+</suite> <!-- Failed suite [Suite] -->
