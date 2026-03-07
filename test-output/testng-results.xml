@@ -2,16 +2,20 @@
 <testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-03-07T00:14:18 IST" name="Suite" finished-at="2026-03-07T00:15:13 IST" duration-ms="55481">
+  <suite started-at="2026-03-07T23:29:51 IST" name="Suite" finished-at="2026-03-07T23:30:29 IST" duration-ms="38039">
     <groups>
     </groups>
-    <test started-at="2026-03-07T00:14:18 IST" name="Test_herokuapp" finished-at="2026-03-07T00:15:13 IST" duration-ms="55481">
+    <test started-at="2026-03-07T23:29:51 IST" name="Test_herokuapp" finished-at="2026-03-07T23:30:29 IST" duration-ms="38039">
       <class name="Demo.Mavenjava.UITests">
-        <test-method is-config="true" signature="setup()[pri:0, instance:Demo.Mavenjava.UITests@6bbe85a8]" started-at="2026-03-07T00:14:18 IST" name="setup" finished-at="2026-03-07T00:14:28 IST" duration-ms="10030" status="PASS">
+        <test-method is-config="true" signature="initiateReport()[pri:0, instance:Demo.Mavenjava.UITests@31ea9581]" started-at="2026-03-07T23:29:50 IST" name="initiateReport" finished-at="2026-03-07T23:29:51 IST" duration-ms="632" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="loginTest(java.lang.String,java.lang.String)[pri:0, instance:Demo.Mavenjava.UITests@6bbe85a8]" started-at="2026-03-07T00:14:28 IST" name="loginTest" data-provider="loginData" finished-at="2026-03-07T00:14:35 IST" duration-ms="6981" status="PASS">
+        </test-method> <!-- initiateReport -->
+        <test-method is-config="true" signature="stratup()[pri:0, instance:Demo.Mavenjava.UITests@31ea9581]" started-at="2026-03-07T23:29:51 IST" name="stratup" finished-at="2026-03-07T23:29:56 IST" duration-ms="5011" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stratup -->
+        <test-method signature="loginTest(java.lang.String,java.lang.String)[pri:0, instance:Demo.Mavenjava.UITests@31ea9581]" started-at="2026-03-07T23:29:56 IST" name="loginTest" data-provider="loginData" finished-at="2026-03-07T23:30:00 IST" duration-ms="4479" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -27,58 +31,62 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:Demo.Mavenjava.UITests@6bbe85a8]" started-at="2026-03-07T00:14:35 IST" name="tearDown" finished-at="2026-03-07T00:14:35 IST" duration-ms="675" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Demo.Mavenjava.UITests@31ea9581]" started-at="2026-03-07T23:30:00 IST" name="tearDown" finished-at="2026-03-07T23:30:01 IST" duration-ms="496" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:Demo.Mavenjava.UITests@6bbe85a8]" started-at="2026-03-07T00:14:35 IST" name="setup" finished-at="2026-03-07T00:14:40 IST" duration-ms="4021" status="PASS">
+        <test-method is-config="true" signature="stratup()[pri:0, instance:Demo.Mavenjava.UITests@31ea9581]" started-at="2026-03-07T23:30:01 IST" name="stratup" finished-at="2026-03-07T23:30:03 IST" duration-ms="2702" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="forgotPasswordTest()[pri:2, instance:Demo.Mavenjava.UITests@6bbe85a8]" started-at="2026-03-07T00:14:40 IST" name="forgotPasswordTest" finished-at="2026-03-07T00:14:44 IST" duration-ms="4136" status="PASS">
+        </test-method> <!-- stratup -->
+        <test-method signature="forgotPasswordTest()[pri:2, instance:Demo.Mavenjava.UITests@31ea9581]" started-at="2026-03-07T23:30:03 IST" name="forgotPasswordTest" finished-at="2026-03-07T23:30:07 IST" duration-ms="3931" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- forgotPasswordTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:Demo.Mavenjava.UITests@6bbe85a8]" started-at="2026-03-07T00:14:44 IST" name="tearDown" finished-at="2026-03-07T00:14:44 IST" duration-ms="679" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Demo.Mavenjava.UITests@31ea9581]" started-at="2026-03-07T23:30:07 IST" name="tearDown" finished-at="2026-03-07T23:30:08 IST" duration-ms="432" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:Demo.Mavenjava.UITests@6bbe85a8]" started-at="2026-03-07T00:14:44 IST" name="setup" finished-at="2026-03-07T00:14:48 IST" duration-ms="3949" status="PASS">
+        <test-method is-config="true" signature="stratup()[pri:0, instance:Demo.Mavenjava.UITests@31ea9581]" started-at="2026-03-07T23:30:08 IST" name="stratup" finished-at="2026-03-07T23:30:13 IST" duration-ms="4929" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="dropdownTest()[pri:3, instance:Demo.Mavenjava.UITests@6bbe85a8]" started-at="2026-03-07T00:14:48 IST" name="dropdownTest" finished-at="2026-03-07T00:14:53 IST" duration-ms="4950" status="PASS">
+        </test-method> <!-- stratup -->
+        <test-method signature="dropdownTest()[pri:3, instance:Demo.Mavenjava.UITests@31ea9581]" started-at="2026-03-07T23:30:13 IST" name="dropdownTest" finished-at="2026-03-07T23:30:14 IST" duration-ms="1274" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- dropdownTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:Demo.Mavenjava.UITests@6bbe85a8]" started-at="2026-03-07T00:14:53 IST" name="tearDown" finished-at="2026-03-07T00:14:54 IST" duration-ms="566" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Demo.Mavenjava.UITests@31ea9581]" started-at="2026-03-07T23:30:14 IST" name="tearDown" finished-at="2026-03-07T23:30:14 IST" duration-ms="450" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:Demo.Mavenjava.UITests@6bbe85a8]" started-at="2026-03-07T00:14:54 IST" name="setup" finished-at="2026-03-07T00:15:01 IST" duration-ms="6864" status="PASS">
+        <test-method is-config="true" signature="stratup()[pri:0, instance:Demo.Mavenjava.UITests@31ea9581]" started-at="2026-03-07T23:30:14 IST" name="stratup" finished-at="2026-03-07T23:30:17 IST" duration-ms="2797" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="fileUploadTest()[pri:4, instance:Demo.Mavenjava.UITests@6bbe85a8]" started-at="2026-03-07T00:15:01 IST" name="fileUploadTest" finished-at="2026-03-07T00:15:02 IST" duration-ms="1581" status="PASS">
+        </test-method> <!-- stratup -->
+        <test-method signature="fileUploadTest()[pri:4, instance:Demo.Mavenjava.UITests@31ea9581]" started-at="2026-03-07T23:30:17 IST" name="fileUploadTest" finished-at="2026-03-07T23:30:21 IST" duration-ms="4143" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- fileUploadTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:Demo.Mavenjava.UITests@6bbe85a8]" started-at="2026-03-07T00:15:02 IST" name="tearDown" finished-at="2026-03-07T00:15:03 IST" duration-ms="594" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Demo.Mavenjava.UITests@31ea9581]" started-at="2026-03-07T23:30:21 IST" name="tearDown" finished-at="2026-03-07T23:30:22 IST" duration-ms="462" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:Demo.Mavenjava.UITests@6bbe85a8]" started-at="2026-03-07T00:15:03 IST" name="setup" finished-at="2026-03-07T00:15:11 IST" duration-ms="8014" status="PASS">
+        <test-method is-config="true" signature="stratup()[pri:0, instance:Demo.Mavenjava.UITests@31ea9581]" started-at="2026-03-07T23:30:22 IST" name="stratup" finished-at="2026-03-07T23:30:27 IST" duration-ms="4756" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="dynamicContentTest()[pri:5, instance:Demo.Mavenjava.UITests@6bbe85a8]" started-at="2026-03-07T00:15:11 IST" name="dynamicContentTest" finished-at="2026-03-07T00:15:12 IST" duration-ms="1598" status="PASS">
+        </test-method> <!-- stratup -->
+        <test-method signature="dynamicContentTest()[pri:5, instance:Demo.Mavenjava.UITests@31ea9581]" started-at="2026-03-07T23:30:27 IST" name="dynamicContentTest" finished-at="2026-03-07T23:30:28 IST" duration-ms="1625" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- dynamicContentTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:Demo.Mavenjava.UITests@6bbe85a8]" started-at="2026-03-07T00:15:12 IST" name="tearDown" finished-at="2026-03-07T00:15:13 IST" duration-ms="613" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:Demo.Mavenjava.UITests@31ea9581]" started-at="2026-03-07T23:30:28 IST" name="tearDown" finished-at="2026-03-07T23:30:29 IST" duration-ms="459" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="flushReport()[pri:0, instance:Demo.Mavenjava.UITests@31ea9581]" started-at="2026-03-07T23:30:29 IST" name="flushReport" finished-at="2026-03-07T23:30:29 IST" duration-ms="641" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flushReport -->
       </class> <!-- Demo.Mavenjava.UITests -->
     </test> <!-- Test_herokuapp -->
   </suite> <!-- Suite -->

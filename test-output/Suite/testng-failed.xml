@@ -5,9 +5,14 @@
     <classes>
       <class name="Demo.Mavenjava.UITests">
         <methods>
+          <include name="dynamicContentTest"/>
           <include name="fileUploadTest"/>
+          <include name="initiateReport"/>
+          <include name="stratup"/>
+          <include name="forgotPasswordTest"/>
+          <include name="dropdownTest"/>
           <include name="tearDown"/>
-          <include name="setup"/>
+          <include name="flushReport"/>
         </methods>
       </class> <!-- Demo.Mavenjava.UITests -->
     </classes>

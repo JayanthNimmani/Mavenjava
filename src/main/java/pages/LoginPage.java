@@ -11,18 +11,15 @@ public class LoginPage {
     private By password = By.id("password");
     private By loginBtn = By.cssSelector("button[type='submit']");
     private By successMsg = By.id("flash");
+    private By auth=By.linkText("Form Authentication");
 
     public LoginPage(WebDriver driver) {
         this.driver = driver;
     }
 
-    public void navigateToLogin() {
-        driver.findElement(By.linkText("Form Authentication")).click();
-       
-    }
-
-    public void login(String user, String pass) {
-    	driver.findElement(By.linkText("Form Authentication")).click();
+   
+      public void login(String user, String pass) {
+    	driver.findElement(auth).click();
         driver.findElement(username).sendKeys(user);
         driver.findElement(password).sendKeys(pass);
         driver.findElement(loginBtn).click();
